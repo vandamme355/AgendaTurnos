@@ -1,0 +1,9 @@
+services:
+  web:
+    image: agendaturnos:ci
+    build: .
+    container_name: agendaturnos
+
+    # Puerto disponible únicamente de forma local.
+    ports:
+      - "127.0.0.1:8080:80"

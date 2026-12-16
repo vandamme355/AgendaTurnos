@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Portal de información y solicitud de horas médicas AgendaTurnos.">
+
+    <title>AgendaTurnos | Atención Médica</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Encabezado principal -->
+    <header class="header">
+        <div class="container header-content">
+            <div class="brand">
+                <span class="brand-icon">✚</span>
+
+                <div>
+                    <h1>AgendaTurnos</h1>
+                    <p>Red de centros de atención ambulatoria</p>
+                </div>
+            </div>
+
+            <nav class="navigation" aria-label="Navegación principal">
+                <a href="#inicio">Inicio</a>
+                <a href="#especialidades">Especialidades</a>
+                <a href="#horarios">Horarios</a>
+                <a href="#solicitud">Solicitar hora</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Presentación del portal -->
+        <section class="hero" id="inicio">
+            <div class="container">
+                <span class="eyebrow">
+                    Tu salud, nuestra prioridad
+                </span>
+
+                <h2>Tu próxima atención médica comienza aquí.</h2>
+
+                <p>
+                    Consulta nuestras especialidades médicas,
+                    revisa los horarios disponibles y conoce
+                    nuestro sistema de solicitud de horas.
+                </p>
+
+                <a href="#solicitud" class="button">
+                    Solicitar hora médica
+                </a>
+            </div>
+        </section>
+
+        <!-- Especialidades médicas -->
+        <section class="section container" id="especialidades">
+
+            <h2>Especialidades médicas</h2>
+
+            <p class="section-description">
+                Conoce las áreas de atención disponibles.
+            </p>
+
+            <div class="cards">
+
+                <article class="card">
+                    <span class="medical-icon">✚</span>
+                    <h3>Medicina general</h3>
+                    <p>
+                        Atención integral, evaluación médica
+                        y controles preventivos.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <span class="medical-icon">♥</span>
+                    <h3>Cardiología</h3>
+                    <p>
+                        Evaluación y prevención de enfermedades
+                        cardiovasculares.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <span class="medical-icon">★</span>
+                    <h3>Pediatría</h3>
+                    <p>
+                        Atención médica orientada a niños,
+                        niñas y adolescentes.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Horarios simulados -->
+        <section class="section container" id="horarios">
+
+            <h2>Horarios disponibles</h2>
+
+            <p class="section-description">
+                Horarios referenciales para fines demostrativos.
+            </p>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Especialidad</th>
+                            <th>Horario</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Medicina general</td>
+                            <td>09:00 - 11:00</td>
+                            <td>
+                                <span class="available">Disponible</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Cardiología</td>
+                            <td>11:00 - 13:00</td>
+                            <td>
+                                <span class="available">Disponible</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Pediatría</td>
+                            <td>14:00 - 16:00</td>
+                            <td>
+                                <span class="available">Disponible</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <!-- Formulario demostrativo -->
+        <section class="section container" id="solicitud">
+
+            <div class="form-container">
+
+                <h2>Solicitud de hora médica</h2>
+
+                <p class="section-description">
+                    Formulario de demostración del portal AgendaTurnos.
+                </p>
+
+                <form autocomplete="off">
+
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            placeholder="Ingrese su nombre"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="correo">Correo electrónico</label>
+                        <input
+                            type="email"
+                            id="correo"
+                            placeholder="ejemplo@correo.cl"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="especialidad">
+                            Especialidad médica
+                        </label>
+
+                        <select id="especialidad">
+                            <option value="">
+                                Seleccionar especialidad
+                            </option>
+                            <option>Medicina general</option>
+                            <option>Cardiología</option>
+                            <option>Pediatría</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fecha">Fecha de atención</label>
+                        <input type="date" id="fecha">
+                    </div>
+
+                    <!-- Botón no funcional -->
+                    <button type="button" class="button">
+                        Solicitar hora
+                    </button>
+
+                    <p class="form-note">
+                        Formulario no funcional para fines académicos.
+                        No se envían ni almacenan datos personales.
+                    </p>
+
+                </form>
+            </div>
+
+        </section>
+
+        <!-- Estado general del servicio -->
+        <section class="section container">
+
+            <div class="service-status">
+
+                <span class="status-dot"></span>
+
+                <div>
+                    <h3>Estado del servicio: Operativo</h3>
+
+                    <p>
+                        Indicador informativo del portal.
+                        Compruebe la disponibilidad mediante
+                        la ruta de verificación.
+                    </p>
+
+                    <a href="verificacion.html">
+                        Verificar estado del servicio
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="container">
+            <p>
+                &copy; 2026 AgendaTurnos.
+                Proyecto académico DevOps.
+            </p>
+
+            <p>IACC | Ingeniería en Informática</p>
+        </div>
+    </footer>
+
+</body>
+</html>

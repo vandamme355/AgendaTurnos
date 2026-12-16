@@ -1,0 +1,461 @@
+
+/* ========================================
+   AgendaTurnos - Hoja de estilos
+   Proyecto académico DevOps
+======================================== */
+
+:root {
+    --primary: #123e53;
+    --secondary: #0f766e;
+    --secondary-hover: #115e59;
+    --background: #f1f5f9;
+    --white: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #dbe3ea;
+    --success: #15803d;
+    --success-light: #dcfce7;
+}
+
+/* Configuración general */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+a {
+    color: var(--secondary);
+}
+
+/* Encabezado */
+
+.header {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 22px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.brand-icon {
+    font-size: 38px;
+    color: #5eead4;
+}
+
+.brand h1 {
+    font-size: 28px;
+    line-height: 1.2;
+}
+
+.brand p {
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+/* Navegación */
+
+.navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.navigation a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.navigation a:hover {
+    color: #5eead4;
+}
+
+/* Presentación principal */
+
+.hero {
+    background: linear-gradient(
+        120deg,
+        #e0f2f1,
+        #f0fdfa
+    );
+
+    padding: 70px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.eyebrow {
+    color: var(--secondary);
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero h2 {
+    color: var(--primary);
+    font-size: clamp(28px, 5vw, 44px);
+    max-width: 750px;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.hero p {
+    max-width: 650px;
+    color: #475569;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+/* Botones */
+
+.button {
+    display: inline-block;
+    background-color: var(--secondary);
+    color: var(--white);
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.button:hover {
+    background-color: var(--secondary-hover);
+}
+
+.button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #14b8a6;
+    outline-offset: 4px;
+}
+
+/* Secciones */
+
+.section {
+    padding-top: 40px;
+    padding-bottom: 15px;
+}
+
+.section h2 {
+    color: var(--primary);
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.section-description {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+/* Tarjetas de especialidades */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.medical-icon {
+    display: block;
+    font-size: 42px;
+    color: var(--secondary);
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Tabla de horarios */
+
+.table-container {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 18px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+td {
+    border-bottom: 1px solid var(--border);
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.available {
+    display: inline-block;
+    background-color: var(--success-light);
+    color: var(--success);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Formulario de solicitud */
+
+.form-container {
+    max-width: 750px;
+    margin: 0 auto;
+    background-color: var(--white);
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background-color: var(--white);
+    font-family: inherit;
+    font-size: 15px;
+    color: var(--text);
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid var(--secondary);
+    outline-offset: 2px;
+}
+
+form .button {
+    width: 100%;
+}
+
+.form-note {
+    margin-top: 15px;
+    color: var(--muted);
+    text-align: center;
+    font-size: 13px;
+}
+
+/* Estado del servicio */
+
+.service-status {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    background-color: var(--success-light);
+    border: 1px solid #86efac;
+    border-radius: 12px;
+    padding: 25px;
+    color: #166534;
+    margin-bottom: 30px;
+}
+
+.status-dot {
+    flex-shrink: 0;
+    width: 14px;
+    height: 14px;
+    margin-top: 7px;
+    background-color: var(--success);
+    border-radius: 50%;
+    box-shadow: 0 0 0 5px rgba(21, 128, 61, 0.12);
+}
+
+.service-status a {
+    display: inline-block;
+    color: #166534;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* Página de verificación */
+
+.verification-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.verification-card {
+    width: 100%;
+    max-width: 650px;
+    padding: 40px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.verification-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background-color: var(--success-light);
+    color: var(--success);
+    font-size: 42px;
+}
+
+.verification-card h1 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.verification-code {
+    display: block;
+    margin: 20px 0;
+    padding: 15px;
+    background-color: var(--success-light);
+    color: var(--success);
+    border: 1px solid #86efac;
+    border-radius: 8px;
+    font-family: Consolas, monospace;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.verification-details {
+    text-align: left;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 8px;
+    background-color: var(--background);
+}
+
+.verification-details p {
+    padding: 7px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.verification-details p:last-child {
+    border-bottom: none;
+}
+
+/* Pie de página */
+
+.footer {
+    margin-top: 35px;
+    padding: 25px 0;
+    background-color: var(--primary);
+    color: var(--white);
+    text-align: center;
+    font-size: 13px;
+}
+
+.footer p + p {
+    margin-top: 5px;
+    color: #cbd5e1;
+}
+
+/* Diseño adaptable */
+
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navigation {
+        gap: 12px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 45px 0;
+    }
+
+    .form-container,
+    .verification-card {
+        padding: 22px;
+    }
+
+    th,
+    td {
+        padding: 12px;
+        font-size: 13px;
+    }
+}

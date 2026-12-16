@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AgendaTurnos | Verificación del servicio</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="verification-page">
+
+    <main class="verification-card">
+
+        <!-- Indicador visual -->
+        <div class="verification-icon"
+             aria-hidden="true">
+            &#10003;
+        </div>
+
+        <h1>Verificación del servicio</h1>
+
+        <p>AgendaTurnos · DevOps CI/CD</p>
+
+        <!-- Identificador requerido por el pipeline -->
+        <div class="verification-code">
+            SERVICIO_OK
+        </div>
+
+        <p>
+            Ruta de comprobación funcional del servicio
+            web AgendaTurnos.
+        </p>
+
+        <!-- Información declarativa del servicio -->
+        <section class="verification-details"
+                 aria-label="Información del servicio">
+
+            <p>
+                <strong>Aplicación:</strong>
+                AgendaTurnos
+            </p>
+
+            <p>
+                <strong>Servidor:</strong>
+                Nginx
+            </p>
+
+            <p>
+                <strong>Entorno:</strong>
+                Desarrollo simulado
+            </p>
+
+            <p>
+                <strong>Puerto interno:</strong>
+                80
+            </p>
+
+            <p>
+                <strong>Puerto local:</strong>
+                8080
+            </p>
+
+            <p>
+                <strong>Versión:</strong>
+                1.0.0
+            </p>
+
+        </section>
+
+        <a href="index.html" class="button">
+            Volver al portal
+        </a>
+
+        <p class="form-note">
+            Proyecto académico DevOps · IACC 2026
+        </p>
+
+    </main>
+
+</body>
+</html>
