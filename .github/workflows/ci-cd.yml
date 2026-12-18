@@ -125,6 +125,16 @@ jobs:
         if: always()
         run: docker compose logs
 
+      # Capturar métricas de consumo de recursos.
+      - name: Capturar métricas del contenedor
+        if: always()
+        run: |
+          if [ -n "$(docker compose ps -q web)" ]; then
+            docker stats --no-stream agendaturnos
+          else
+            echo "No hay un contenedor activo para monitorear."
+          fi
+
       # Finaliza el entorno simulado.
       - name: Detener contenedores
         if: always()
